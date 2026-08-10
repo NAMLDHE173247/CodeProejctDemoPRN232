@@ -1,0 +1,101 @@
+[
+  {
+    "Name": "Super Admin",
+    "Email": "admin@ebayclone.com",
+    "Password": "Admin@123",
+    "Role": "SuperAdmin",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Apple Store Owner",
+    "Email": "khoandhe182359@fpt.edu.vn",
+    "Password": "2004",
+    "Role": "Seller",
+    "AvatarUrl": "avatars/apple.png",
+    "Status": 1,
+    "isTracking": true
+  },
+  {
+    "Name": "Dell Store Owner",
+    "Email": "dell@store.com",
+    "Password": "Dell@123",
+    "Role": "Seller",
+    "AvatarUrl": "avatars/dell.png",
+    "Status": 1,
+    "isTracking": true
+  },
+  {
+    "Name": "HP Store Owner",
+    "Email": "hp@store.com",
+    "Password": "Hp@123",
+    "Role": "Seller",
+    "AvatarUrl": "avatars/hp.png",
+    "Status": 1,
+    "isTracking": true
+  },
+  {
+    "Name": "Normal Buyer",
+    "Email": "dikhoadiem@gmail.com",
+    "Password": "2004",
+    "Role": "Buyer",
+    "AvatarUrl": "avatars/buyer.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin Support",
+    "Email": "hieple100704@gmail.com",
+    "Password": "Admin@123",
+    "Role": "Support",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin Monitor",
+    "Email": "luans1mple2004@gmail.com",
+    "Password": "Admin@123",
+    "Role": "Monitor",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin Compliance",
+    "Email": "dikhoadiem@gmail.com",
+    "Password": "Admin@123",
+    "Role": "Compliance",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin General",
+    "Email": "nguyenmanhc151@gmail.com",
+    "Password": "Admin@123",
+    "Role": "Admin",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin General 2",
+    "Email": "datdoan058@gmail.com",
+    "Password": "123",
+    "Role": "Admin",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  },
+  {
+    "Name": "Admin General 3",
+    "Email": "ngovancuong178@gmail.com",
+    "Password": "123",
+    "Role": "Admin",
+    "AvatarUrl": "avatars/admin.png",
+    "Status": 1,
+    "isTracking": false
+  }
+]

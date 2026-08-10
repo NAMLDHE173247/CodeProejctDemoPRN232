@@ -1,0 +1,78 @@
+[
+    {
+        "OrderId": 5,
+        "RaisedById": 5,
+        "Reason": "Sản phẩm lỗi",
+        "Description": "Laptop không lên nguồn",
+        "Status": "Resolved",
+        "ProductId": 101,
+        "DisputeType": "ProductIssue",
+        "AdminDecision": "Hoàn tiền 100% cho khách hàng",
+        "ResolvedAt": "2025-03-27T15:00:00",
+        "CreateAt": "2025-03-26T10:00:00",
+
+        "BuyerChoice": null,
+        "SellerTrackingInfo": null,
+        "SellerResponseDeadline": null,
+        "ReturnDeadline": null,
+        "EscalatedToAdmin": true,
+        "BuyerEscalationChoice": "AcceptResolution"
+    },
+    {
+        "OrderId": 12,
+        "RaisedById": 5,
+        "Reason": "Bể vỡ",
+        "Description": "Màn hình bị nứt khi nhận",
+        "Status": "Processing",
+        "ProductId": 205,
+        "DisputeType": "ShippingDamage",
+        "AdminDecision": null,
+        "ResolvedAt": null,
+        "CreateAt": "2025-07-08T11:00:00",
+
+        "BuyerChoice": "ContinueWaiting",
+        "SellerTrackingInfo": "VNPOST-99238123",
+        "SellerResponseDeadline": "2025-07-11T11:00:00",
+        "ReturnDeadline": null,
+        "EscalatedToAdmin": false,
+        "BuyerEscalationChoice": null
+    },
+    {
+        "OrderId": 19,
+        "RaisedById": 5,
+        "Reason": "Sai mô tả",
+        "Description": "Cấu hình RAM không đúng như quảng cáo",
+        "Status": "Pending",
+        "ProductId": 309,
+        "DisputeType": "NotAsDescribed",
+        "AdminDecision": null,
+        "ResolvedAt": null,
+        "CreateAt": "2025-10-26T09:00:00",
+
+        "BuyerChoice": null,
+        "SellerTrackingInfo": null,
+        "SellerResponseDeadline": null,
+        "ReturnDeadline": null,
+        "EscalatedToAdmin": false,
+        "BuyerEscalationChoice": null
+    },
+    {
+        "OrderId": 27,
+        "RaisedById": 5,
+        "Reason": "Giao chậm",
+        "Description": "Quá 10 ngày chưa nhận được hàng",
+        "Status": "Rejected",
+        "ProductId": 412,
+        "DisputeType": "LateDelivery",
+        "AdminDecision": "Đơn hàng vẫn trong thời gian vận chuyển hợp lệ",
+        "ResolvedAt": "2026-02-17T09:30:00",
+        "CreateAt": "2026-02-16T14:00:00",
+
+        "BuyerChoice": "RequestRefund",
+        "SellerTrackingInfo": "GHN-81273912",
+        "SellerResponseDeadline": null,
+        "ReturnDeadline": null,
+        "EscalatedToAdmin": true,
+        "BuyerEscalationChoice": "AcceptResolution"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "Id": 1,
+        "CartId": 1,
+        "ProductVariantId": 1,
+        "Quantity": 1,
+        "isActives": 1
+    },
+    {
+        "Id": 2,
+        "CartId": 1,
+        "ProductVariantId": 4,
+        "Quantity": 2,
+        "isActives": 1
+    },
+    {
+        "Id": 3,
+        "CartId": 1,
+        "ProductVariantId": 7,
+        "Quantity": 1,
+        "isActives": 1
+    },
+    {
+        "Id": 4,
+        "CartId": 1,
+        "ProductVariantId": 10,
+        "Quantity": 3,
+        "isActives": 1
+    }
+]

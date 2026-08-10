@@ -1,0 +1,9 @@
+e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\Services\Background\EmailBackgroundWorker.cs(25,50): error CS1061: 'EmailQueue' does not contain a definition for 'ReadAllAsync' and no accessible extension method 'ReadAllAsync' accepting a first argument of type 'EmailQueue' could be found (are you missing a using directive or an assembly reference?) [e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\EbayClone.csproj]
+e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\Services\Background\EmailQueue.cs(40,86): error CS1503: Argument 6: cannot convert from 'System.Threading.CancellationToken' to 'bool' [e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\EbayClone.csproj]
+e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\Services\Background\EmailQueue.cs(66,86): error CS1503: Argument 6: cannot convert from 'System.Threading.CancellationToken' to 'bool' [e:\FPTedu\SP26\PRN232\Project\EbayClone\EbayClone\EbayClone.csproj]
+
+Build FAILED.
+    472 Warning(s)
+    3 Error(s)
+
+Time Elapsed 00:00:02.27

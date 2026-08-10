@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Dell",
+    "normalizeName": "DELL",
+    "logoUrl": "https://cdn.ebayclone.com/brands/dell.png",
+    "owner": "Dell Technologies"
+  },
+  {
+    "name": "HP",
+    "normalizeName": "HP",
+    "logoUrl": "https://cdn.ebayclone.com/brands/hp.png",
+    "owner": "Hewlett-Packard"
+  },
+  {
+    "name": "Apple",
+    "normalizeName": "APPLE",
+    "logoUrl": "https://cdn.ebayclone.com/brands/apple.png",
+    "owner": "Apple Inc."
+  },
+  {
+    "name": "Asus",
+    "normalizeName": "ASUS",
+    "logoUrl": "https://cdn.ebayclone.com/brands/asus.png",
+    "owner": "ASUSTeK"
+  },
+  {
+    "name": "Lenovo",
+    "normalizeName": "LENOVO",
+    "logoUrl": "https://cdn.ebayclone.com/brands/lenovo.png",
+    "owner": "Lenovo Group"
+  }
+]

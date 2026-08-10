@@ -1,0 +1,33 @@
+# Archive files used for the import process
+*.zip
+*.rar
+
+# Git metadata from the extracted projects
+**/.git/
+
+# Environment files and local secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Common generated files
+**/node_modules/
+**/bin/
+**/obj/
+**/.vs/
+**/build/
+**/dist/
+**/coverage/
+**/TestResults/
+**/.vagrant/
+
+# Local ASP.NET settings that may contain credentials
+**/appsettings.*.json
+!**/appsettings.example.json
+
+# Local/editor files
+**/.idea/
+**/.vscode/
+**/*.user
+**/*.suo
+**/*.log

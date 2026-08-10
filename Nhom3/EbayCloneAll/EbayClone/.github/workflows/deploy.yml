@@ -1,0 +1,57 @@
+name: CI/CD Pipeline EbayClone
+
+on:
+  push:
+    branches: [ "main", "ci/cd","ci/cd2" ]
+
+env:
+  DOCKER_IMAGE: ducluan/ebay-clone
+  DOCKER_TAG: latest
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Restore & Test
+        run: |
+          dotnet restore
+          dotnet test --no-restore --verbosity normal
+
+  build-and-push:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Login to DockerHub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
+
+      - name: Build and push
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          push: true
+          tags: ${{ env.DOCKER_IMAGE }}:${{ env.DOCKER_TAG }}
+
+  deploy:
+    needs: build-and-push
+    runs-on: self-hosted
+    steps:
+      - name: Update K8s Deployment
+        run: |
+          # Lệnh này sẽ tự động tìm đúng tên container bên trong deployment 'ebay-app' và update image
+          # K8s sẽ tự nhận diện container cần thay thế
+          kubectl set image deployment/ebay-app ebay-clone=${{ env.DOCKER_IMAGE }}:${{ env.DOCKER_TAG }}
+          
+          # Force restart để đảm bảo K8s kéo bản mới nhất từ Docker Hub về
+          kubectl rollout restart deployment/ebay-app
+          
+          # Chờ trạng thái cập nhật thành công
+          kubectl rollout status deployment/ebay-app

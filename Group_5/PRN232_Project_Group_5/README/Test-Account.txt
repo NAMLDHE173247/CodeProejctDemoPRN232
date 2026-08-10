@@ -1,0 +1,12 @@
+====Buyer====
+Username: user1
+Password: 123456
+
+====Seller====
+Username: user2@example.com
+Password: 123
+
+
+====Supporter====
+Username: bob
+Password: 123456

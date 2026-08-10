@@ -1,0 +1,162 @@
+[
+  {
+    "ProductId": 3,
+    "Action": "PositiveReview",
+    "ScoreChange": 10,
+    "Reason": "Sản phẩm đúng mô tả, đóng gói cẩn thận",
+    "CreatedAt": "2026-01-05T10:15:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "FastShipping",
+    "ScoreChange": 5,
+    "Reason": "Giao hàng nhanh hơn dự kiến",
+    "CreatedAt": "2026-01-06T08:20:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "NegativeReview",
+    "ScoreChange": -5,
+    "Reason": "Hộp sản phẩm hơi móp",
+    "CreatedAt": "2026-01-07T09:40:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "HighQuality",
+    "ScoreChange": 10,
+    "Reason": "Chất lượng vượt mong đợi",
+    "CreatedAt": "2026-01-08T11:00:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "SellerSupport",
+    "ScoreChange": 5,
+    "Reason": "Shop hỗ trợ khách hàng tốt",
+    "CreatedAt": "2026-01-09T14:30:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "PositiveReview",
+    "ScoreChange": 10,
+    "Reason": "Giày đẹp, đúng size",
+    "CreatedAt": "2026-01-04T16:10:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "WrongSizeComplaint",
+    "ScoreChange": -10,
+    "Reason": "Một số khách phản ánh size hơi chật",
+    "CreatedAt": "2026-01-05T17:45:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "MaterialQuality",
+    "ScoreChange": 10,
+    "Reason": "Chất liệu da tốt, đúng hàng chính hãng",
+    "CreatedAt": "2026-01-06T10:00:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "HighDemand",
+    "ScoreChange": 5,
+    "Reason": "Sản phẩm bán chạy",
+    "CreatedAt": "2026-01-07T13:20:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 3,
+    "Action": "ReturnHandledWell",
+    "ScoreChange": 5,
+    "Reason": "Đổi trả nhanh gọn",
+    "CreatedAt": "2026-01-08T15:50:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 7,
+    "Action": "AuctionSuccess",
+    "ScoreChange": 15,
+    "Reason": "Phiên đấu giá thành công",
+    "CreatedAt": "2026-01-10T20:10:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 7,
+    "Action": "LuxuryAuthenticity",
+    "ScoreChange": 20,
+    "Reason": "Xác thực đồng hồ chính hãng",
+    "CreatedAt": "2026-01-11T09:30:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 7,
+    "Action": "LateResponse",
+    "ScoreChange": -10,
+    "Reason": "Người bán phản hồi chậm",
+    "CreatedAt": "2026-01-12T18:00:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 7,
+    "Action": "HighBidCompetition",
+    "ScoreChange": 10,
+    "Reason": "Nhiều người tham gia đấu giá",
+    "CreatedAt": "2026-01-13T21:45:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 7,
+    "Action": "SecurePackaging",
+    "ScoreChange": 5,
+    "Reason": "Đóng gói an toàn cho hàng giá trị cao",
+    "CreatedAt": "2026-01-14T08:15:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 15,
+    "Action": "AuctionSuccess",
+    "ScoreChange": 15,
+    "Reason": "Đấu giá PS5 thành công",
+    "CreatedAt": "2026-01-15T22:00:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 15,
+    "Action": "HighDemand",
+    "ScoreChange": 10,
+    "Reason": "Sản phẩm rất được săn đón",
+    "CreatedAt": "2026-01-16T10:40:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 15,
+    "Action": "PriceTooHighComplaint",
+    "ScoreChange": -5,
+    "Reason": "Một số người dùng cho rằng giá cao",
+    "CreatedAt": "2026-01-17T14:20:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 15,
+    "Action": "FastShipping",
+    "ScoreChange": 5,
+    "Reason": "Giao hàng nhanh",
+    "CreatedAt": "2026-01-18T09:10:00Z",
+    "CreatedByUserId": 2
+  },
+  {
+    "ProductId": 15,
+    "Action": "GoodPackaging",
+    "ScoreChange": 5,
+    "Reason": "Đóng gói chắc chắn",
+    "CreatedAt": "2026-01-19T11:55:00Z",
+    "CreatedByUserId": 2
+  }
+]

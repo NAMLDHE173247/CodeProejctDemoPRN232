@@ -1,0 +1,98 @@
+[
+  {
+    "ProductId": 5,
+    "Name": "16GB RAM / 512GB SSD",
+    "Price": 32990000,
+    "Quantity": 20
+  },
+  {
+    "ProductId": 5,
+    "Name": "32GB RAM / 1TB SSD",
+    "Price": 36990000,
+    "Quantity": 15
+  },
+  {
+    "ProductId": 5,
+    "Name": "64GB RAM / 2TB SSD",
+    "Price": 41990000,
+    "Quantity": 10
+  },
+  {
+    "ProductId": 3,
+    "Name": "i5 / 16GB / 512GB",
+    "Price": 28900000,
+    "Quantity": 25
+  },
+  {
+    "ProductId": 3,
+    "Name": "i7 / 16GB / 512GB",
+    "Price": 32900000,
+    "Quantity": 30
+  },
+  {
+    "ProductId": 3,
+    "Name": "i7 / 32GB / 1TB",
+    "Price": 38900000,
+    "Quantity": 20
+  },
+  {
+    "ProductId": 1,
+    "Name": "M3 / 16GB RAM / 512GB SSD",
+    "Price": 42000000,
+    "Quantity": 10
+  },
+  {
+    "ProductId": 1,
+    "Name": "M3 / 24GB RAM / 1TB SSD",
+    "Price": 48000000,
+    "Quantity": 5
+  },
+  {
+    "ProductId": 13,
+    "Name": "Ryzen 7 / 16GB / 512GB",
+    "Price": 29500000,
+    "Quantity": 80
+  },
+  {
+    "ProductId": 13,
+    "Name": "Ryzen 7 / 32GB / 1TB",
+    "Price": 33500000,
+    "Quantity": 100
+  },
+  {
+    "ProductId": 14,
+    "Name": "Standard Config",
+    "Price": 31000000,
+    "Quantity": 40
+  },
+  {
+    "ProductId": 14,
+    "Name": "Silver Edition",
+    "Price": 32500000,
+    "Quantity": 45
+  },
+  {
+    "ProductId": 15,
+    "Name": "Enterprise Edition",
+    "Price": 35000000,
+    "Quantity": 30
+  },
+  {
+    "ProductId": 15,
+    "Name": "Pro Edition",
+    "Price": 31000000,
+    "Quantity": 20
+  },
+  {
+    "ProductId": 4,
+    "Name": "i3 / 8GB / 256GB",
+    "Price": 16500000,
+    "Quantity": 5
+  },
+  {
+    "ProductId": 2,
+    "Name": "M2 / 8GB / 256GB",
+    "Price": 26500000,
+    "Quantity": 18
+  }
+]

@@ -1,0 +1,18 @@
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(181,39): error CS1061: 'int' does not contain a definition for 'HasValue' and no accessible extension method 'HasValue' accepting a first argument of type 'int' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(183,40): error CS1061: 'NotificationChannelQueue' does not contain a definition for 'Writer' and no accessible extension method 'Writer' accepting a first argument of type 'NotificationChannelQueue' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(183,60): error CS0246: The type or namespace name 'NotificationMessage' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(187,75): error CS1061: 'int' does not contain a definition for 'Value' and no accessible extension method 'Value' accepting a first argument of type 'int' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(194,40): error CS1061: 'NotificationChannelQueue' does not contain a definition for 'Writer' and no accessible extension method 'Writer' accepting a first argument of type 'NotificationChannelQueue' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(194,60): error CS0246: The type or namespace name 'NotificationMessage' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(247,35): error CS1061: 'int' does not contain a definition for 'HasValue' and no accessible extension method 'HasValue' accepting a first argument of type 'int' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(249,36): error CS1061: 'NotificationChannelQueue' does not contain a definition for 'Writer' and no accessible extension method 'Writer' accepting a first argument of type 'NotificationChannelQueue' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(249,56): error CS0246: The type or namespace name 'NotificationMessage' could not be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+C:\Users\Admin\Desktop\EbayClone\EbayClone\Services\Imp\ReportService.cs(253,71): error CS1061: 'int' does not contain a definition for 'Value' and no accessible extension method 'Value' accepting a first argument of type 'int' could be found (are you missing a using directive or an assembly reference?) [C:\Users\Admin\Desktop\EbayClone\EbayClone\EbayClone.csproj]
+
+Build FAILED.
+    427 Warning(s)
+    10 Error(s)
+
+Time Elapsed 00:00:02.19
+
+Workload updates are available. Run `dotnet workload list` for more information.
